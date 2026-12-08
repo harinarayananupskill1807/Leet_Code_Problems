@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/1202-smallest-string-with-swaps) |
+| [2256-minimum-average-difference](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,4 +69,8 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
