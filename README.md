@@ -7,11 +7,13 @@
 | [0001-two-sum](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [2256-minimum-average-difference](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -60,6 +62,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
