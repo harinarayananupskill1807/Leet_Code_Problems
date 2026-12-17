@@ -8,6 +8,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [2256-minimum-average-difference](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2295-replace-elements-in-an-array) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -76,4 +77,8 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2256-minimum-average-difference) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
