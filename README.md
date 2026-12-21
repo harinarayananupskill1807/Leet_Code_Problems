@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/1202-smallest-string-with-swaps) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3884-first-matching-character-from-both-ends) |
@@ -68,6 +69,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
