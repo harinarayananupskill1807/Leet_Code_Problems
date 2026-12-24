@@ -83,4 +83,12 @@
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
