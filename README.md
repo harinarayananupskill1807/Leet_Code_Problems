@@ -10,6 +10,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -83,6 +84,7 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Enumeration
 |  |
 | ------- |
