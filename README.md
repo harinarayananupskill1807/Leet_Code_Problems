@@ -8,6 +8,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [2256-minimum-average-difference](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2295-replace-elements-in-an-array) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -49,10 +50,12 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -76,6 +79,7 @@
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Greedy
 |  |
 | ------- |
@@ -97,4 +101,12 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harinarayananupskill1807/Leet_Code_Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
